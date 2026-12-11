@@ -1,0 +1,4 @@
+vendor/
+*.zip
+*.exe
+*.o
